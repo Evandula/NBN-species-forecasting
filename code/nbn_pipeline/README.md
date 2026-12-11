@@ -38,4 +38,16 @@ External downloads:
 - OS Open Rivers, GB: `env_predictors/extra/oprvrs_gpkg_gb/Data/oprvrs_gb.gpkg`
 - Copernicus GLO-30 DEM, as slope in degrees, British National Grid, sea masked: `dem/Copernicus_GB_bng-SLOPE_land.tif`
 
+## Derived layers included
+
+`derived/` holds the predictor layers and the 10 km grid already built by
+`predictors/` and `00_grid_10km.R`. Copy its contents into `DATA_DIR` to skip
+those steps.
+
+These are per-cell summaries of: CORINE Land Cover 2006 (© European Union,
+Copernicus Land Monitoring Service); OS OpenMap Local and OS Open Rivers
+(contains OS data © Crown copyright and database right, Open Government
+Licence); Copernicus GLO-30 DEM (© DLR e.V. and Airbus Defence and Space,
+provided under COPERNICUS by the European Union and ESA).
+
 R packages: sf, dplyr, tidyr, terra, httr2, dbarts, ranger, xgboost.
